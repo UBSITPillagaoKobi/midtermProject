@@ -1,0 +1,15 @@
+<div class="container mt-4">
+    @if(products){
+        <div class="details-card">
+            <div class="details-header">
+                <div class="avatar">{{ product.name}}{{ product.id }}
+                    <div>
+                        <h2>{{product.name}} {{product.id}}</h2>
+                        <span class="badge" [ngClass] = "'badge-' + product.role">
+                            | {{product.role | uppercase }}
+                        </span>
+                </div>
+            </div>
+        </div>
+    }
+</div>

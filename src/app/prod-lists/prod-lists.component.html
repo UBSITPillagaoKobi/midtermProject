@@ -1,0 +1,12 @@
+<div class="card">
+    <div class="card-header">
+        <h2>Products</h2>
+
+        <input
+            [(ngModel)]="searchTerm"
+            placeholder="Search by name, department, or role....."
+            class="search-input"
+        />
+    </div>
+    <p class="result-count"> Showing {{ products.length }} of {{  products }}</p>
+</div>
